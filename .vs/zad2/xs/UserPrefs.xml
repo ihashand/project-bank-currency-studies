@@ -1,0 +1,34 @@
+﻿<Properties StartupConfiguration="{1D349B73-4C9E-4EFD-B9D1-2CBFF1F223CC}|Default">
+  <MonoDevelop.Ide.ItemProperties.zad2 PreferredExecutionTarget="MonoDevelop.Default" />
+  <MonoDevelop.Ide.Workbench ActiveDocument="zad2/Bank.cs">
+    <Files>
+      <File FileName="zad2/Bank.cs" Line="23" Column="10" />
+      <File FileName="zad2/Program.cs" />
+      <File FileName="Zad2.tests/KantorTests.cs" />
+      <File FileName="zad2/Kantor.cs" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="zad2" expanded="True">
+            <Node name="zad2" expanded="True">
+              <Node name="Bank.cs" selected="True" />
+            </Node>
+            <Node name="Zad2.tests" expanded="True" />
+          </Node>
+        </State>
+      </Pad>
+      <Pad Id="MonoDevelop.UnitTesting.TestPad">
+        <State name="__root__">
+          <Node name="zad2" selected="True" />
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MultiItemStartupConfigurations />
+</Properties>
